@@ -1,0 +1,19 @@
+# Versions this project was run with (Python 3.11, Windows, CUDA 12.8).
+# Install torch/torchvision from the CUDA index first:
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.22.1
+sentencepiece==0.2.3
+protobuf==7.36.1
+easyocr==1.7.2
+opencv-python-headless
+nltk==3.10.4
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+pillow
+kaggle
+pytest
